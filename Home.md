@@ -1,8 +1,8 @@
-**NGUYÊN TẮC CƠ BẢN CỦA KIỂM THỬ**
+# **NGUYÊN TẮC CƠ BẢN CỦA KIỂM THỬ**
 
-# 1.  **Tại sao kiểm thử là** **cần thiết.**
+## 1.  **Tại sao kiểm thử là** **cần thiết.**
 
-    ## 1.1  **Giới thiệu.**
+   ##   1.1  **Giới thiệu.**
 
         Trong tài liệu này chúng ta sẽ đi tìm hiểu tại sao kiểm thử lại cần thiết bằng cách đi mô tả và minh họa làm thế nào mà những lỗi phần mềm ảnh hưởng đến con người. Chúng ta cũng sẽ đi giải thích tại sao kiểm thử là cần thiết. Làm thế nào để kiểm thử một phần mềm, cách kiểm thử để đảm bảo chất lượng của phần mềm và một số nguyên tắc cơ bản của kiểm thử.
 
@@ -116,7 +116,7 @@
 
 -   Dưới áp lực của công việc bao gồm thời gian, ngân sách đi cùng với đó là các giải pháp về công nghệ mà khách hàng yêu cầu. Cả khách hàng và nhà quản lý dự án chỉ muốn cung cấp một lượng kinh phí nhất định cho việc kiểm thử phần mềm. Do đó chúng ta không thể thực hiện toàn bộ được mà chỉ tập chung vào các chức năng chính.
 
-1.  **Các nguyên tắc kiểm thử.**
+# 2.  **Các nguyên tắc kiểm thử.**
 
 **Nguyên tắc 1:** Kiểm thử dưa ra lỗi.
 
