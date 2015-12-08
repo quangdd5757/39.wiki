@@ -223,3 +223,49 @@ Hoạt động phân tích và thiết kế kiểm thử có những nhiệm v�
 > Kiểm thử chấm dứt khi hệ thống phần mềm được release, một dự án kiểm thử được hoàn thành (hoặc bị hủy) là một mốc milestone đạt được, hoặc sự bảo trì đã được hoàn thành.
 
 1.  **Tâm lý học của kiểm thử.**
+> Độ tin cậy của phần mềm là độ đo về mức độ tốt của các dịch vụ mà hệ cung cấp cho máy tính. Cần chú ý là người dùng không xét rằng các dịch vụ là quan trọng như nhau.
+>
+> Có 4 thuộc tính quan trọng trong việc quyết định tính tin cậy của một phần mềm:
+
+-   Availability (Tính sẵn có): là thước đo về khả năng cung cấp các tính năng một cách liên tục cho người dùng đảm bảo không bị gián đoạn trong một khoảng xác định (có thể là thời gian hay số lượng yêu cầu)
+
+-   Reliability (Độ tin cậy): là thước đo về sự chính xác, hiệu quả trong việc cung cấp các tính năng người dùng mong muốn trong một khoảng thời gian sử dụng xác định.
+
+-   Safety (Sự an toàn): đảm bảo khi hoạt động hoặc khi bị sự cố phần mềm không gây ra thiệt hại cho người dùng.
+
+-   Security (Khả năng bảo mật): chống các can thiệp xấu từ bên ngoài nhằm phá hoại phần mềm hoặc đánh cắp thông tin.
+
+> Vai trò của 1 tester trong việc kiêm thử
+
+-   Đưa ra thông tin chính xác về lỗi và những thay đổi
+
+<!-- -->
+
+-   Hiểu quan niệm từ các nhà phát triển về lĩnh vực phần mềm
+
+-   Đưa code test đến một tiêu chuẩn thống nhất
+
+-   Tìm ra lỗi
+
+-   Yêu cầu kĩ thuật và kế hoạch test
+
+-   Thực hiện nghiêm túc báo cáo về lỗi
+
+-   Đưa ra các dự đoán về mức độ lỗi trong tương lai
+
+-   Cải thiện trình độ test
+
+-   Trách nhiệm của testers
+
+-   Theo dõi kế hoạch test, bàn thảo…giống như hồ sơ.
+
+-   Báo cáo lỗi khách quan và chính xác
+
+-   Kiểm tra lỗi có đúng không trước khi báo cáo
+
+-   Đánh giá khách quan rủi ro
+
+-   Thận trọng với những gì bạn báo cáo
+
+-   Báo cáo sự thật
+
