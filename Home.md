@@ -218,7 +218,7 @@ Hoạt động phân tích và thiết kế kiểm thử có những nhiệm v�
 
 -   Viết báo cáo kết luận cho những bên liên quan tới dự án.
 
-### 3.5  **Những hoạt động chấm dứt quá trình kiểm thử. **
+### 3.5  **Những hoạt động chấm dứt quá trình kiểm thử.**
 
 > Kiểm thử chấm dứt khi hệ thống phần mềm được release, một dự án kiểm thử được hoàn thành (hoặc bị hủy) là một mốc milestone đạt được, hoặc sự bảo trì đã được hoàn thành.
 
@@ -241,33 +241,33 @@ Hoạt động phân tích và thiết kế kiểm thử có những nhiệm v�
 
 <!-- -->
 
--   Hiểu quan niệm từ các nhà phát triển về lĩnh vực phần mềm
+-   Hiểu quan niệm từ các nhà phát triển về lĩnh vực phần mềm.
 
--   Đưa code test đến một tiêu chuẩn thống nhất
+-   Đưa code test đến một tiêu chuẩn thống nhất.
 
--   Tìm ra lỗi
+-   Tìm ra lỗi.
 
--   Yêu cầu kĩ thuật và kế hoạch test
+-   Yêu cầu kĩ thuật và kế hoạch test.
 
--   Thực hiện nghiêm túc báo cáo về lỗi
+-   Thực hiện nghiêm túc báo cáo về lỗi.
 
--   Đưa ra các dự đoán về mức độ lỗi trong tương lai
+-   Đưa ra các dự đoán về mức độ lỗi trong tương lai.
 
--   Cải thiện trình độ test
+-   Cải thiện trình độ test.
 
--   Trách nhiệm của testers
+-   Trách nhiệm của testers.
 
 -   Theo dõi kế hoạch test, bàn thảo…giống như hồ sơ.
 
--   Báo cáo lỗi khách quan và chính xác
+-   Báo cáo lỗi khách quan và chính xác.
 
--   Kiểm tra lỗi có đúng không trước khi báo cáo
+-   Kiểm tra lỗi có đúng không trước khi báo cáo.
 
--   Đánh giá khách quan rủi ro
+-   Đánh giá khách quan rủi ro.
 
--   Thận trọng với những gì bạn báo cáo
+-   Thận trọng với những gì bạn báo cáo.
 
--   Báo cáo sự thật
+-   Báo cáo sự thật.
 
 ## 5.  **Mức độ ưu tiên của kiểm thử.**
 
