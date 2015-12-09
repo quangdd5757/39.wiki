@@ -66,7 +66,7 @@
 >
 > Theo tài liệu của Boehm, chi phí cho việc tìm và sửa lỗi phần mềm sẽ tăng theo hàm mũ trong biểu đồ sau:
 >
-> ![](./media/image1.jpg)
+> <img src="https://imgur.com/delete/8dUbcfvDmrAhLjg">
 
 ### 1.6  **Vai trò của kiểm thử trong phát triển, bảo trì và hoạt động của phần mềm.**
 
