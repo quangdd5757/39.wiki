@@ -184,7 +184,7 @@ Hoạt động phân tích và thiết kế kiểm thử có những nhiệm v�
 
 -   Thiêt kế môi trường kiểm thử và xác định bất cứ cơ sở hạ tầng và các test tool được yêu cầu.
 
-    1.  **Thực thi kiểm thử.**
+## 3.3  **Thực thi kiểm thử.**
 
 > Đây là hoạt động mà những kịch bản hoặc các thủ tục kiểm thử được đặc tả bởi dự kết hợp các trường hợp kiểm thử theo thứ tự riêng và bao gồm bất cứ thông tin cần thiết nào cho việc thực thi test, môi trường được thiết lập và việc kiểm thử được chạy.
 >
@@ -206,7 +206,7 @@ Hoạt động phân tích và thiết kế kiểm thử có những nhiệm v�
 
 -   Báo cáo sự khác biệt và phân tích chúng để tìm ra nguyên do lỗi (trong khi lập trình, trong dữ liệu đặc tả, trong tài liệu test hoặc lỗi khi kiểm thử được thực thi).
 
-    1.  **Đánh giá tiêu chí và thực hiện báo cáo.**
+## 3.4  **Đánh giá tiêu chí và thực hiện báo cáo.**
 
 > Đây là hoạt động mà việc thực thi kiểm thử được thẩm định lại các đối tượng đã được định nghĩa. Việc này nên được hoàn thành cho lỗi mức kiểm thử
 >
@@ -218,11 +218,11 @@ Hoạt động phân tích và thiết kế kiểm thử có những nhiệm v�
 
 -   Viết báo cáo kết luận cho những bên liên quan tới dự án.
 
-    1.  **Những hoạt động chấm dứt quá trình kiểm thử. **
+## 3.5  **Những hoạt động chấm dứt quá trình kiểm thử. **
 
 > Kiểm thử chấm dứt khi hệ thống phần mềm được release, một dự án kiểm thử được hoàn thành (hoặc bị hủy) là một mốc milestone đạt được, hoặc sự bảo trì đã được hoàn thành.
 
-1.  **Tâm lý học của kiểm thử.**
+## 4.  **Tâm lý học của kiểm thử.**
 > Độ tin cậy của phần mềm là độ đo về mức độ tốt của các dịch vụ mà hệ cung cấp cho máy tính. Cần chú ý là người dùng không xét rằng các dịch vụ là quan trọng như nhau.
 >
 > Có 4 thuộc tính quan trọng trong việc quyết định tính tin cậy của một phần mềm:
