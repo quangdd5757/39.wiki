@@ -65,8 +65,8 @@
 > Việc kiểm thử và sửa lỗi phần mềm có thể thực hiện trong bất cứ giai đoạn nào của vòng đời phần mềm. Tuy nhiên công việc này nên được thực hiện càng sớm càng tốt vì càng về giai đoạn sau của vòng đời phần mềm, chi phí cho việc tìm và sửa lỗi càng tăng, đặc biệt là đến giai đoạn đã triển khai phần mềm thì chi phí cho sửa lỗi sẽ trở nên rất lớn và ảnh hưởng trực tiếp đến uy tín của tổ chức phát triển phần mềm.
 >
 > Theo tài liệu của Boehm, chi phí cho việc tìm và sửa lỗi phần mềm sẽ tăng theo hàm mũ trong biểu đồ sau:
->
-<img src="http://imgur.com/XZeuFms">
+
+[Imgur](http://i.imgur.com/XZeuFms.jpg?2)
 
 ### 1.6  **Vai trò của kiểm thử trong phát triển, bảo trì và hoạt động của phần mềm.**
 
