@@ -218,7 +218,7 @@ Hoạt động phân tích và thiết kế kiểm thử có những nhiệm v�
 
 -   Viết báo cáo kết luận cho những bên liên quan tới dự án.
 
-## 3.5  **Những hoạt động chấm dứt quá trình kiểm thử. **
+## 3.5  **Những hoạt động chấm dứt quá trình kiểm thử.**
 
 > Kiểm thử chấm dứt khi hệ thống phần mềm được release, một dự án kiểm thử được hoàn thành (hoặc bị hủy) là một mốc milestone đạt được, hoặc sự bảo trì đã được hoàn thành.
 
