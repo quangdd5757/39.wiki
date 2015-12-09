@@ -1,4 +1,24 @@
-# **NGUYÊN TẮC CƠ BẢN CỦA KIỂM THỬ**
+## **BẢN BÁO CÁO BÀI TẬP TUẦN 9 – TÀI LIỆU ISTQB (SLIDE 01)**
+
+### **NGUYÊN TẮC CƠ BẢN CỦA KIỂM THỬ**
+
+**Bộ môn :** Kiểm thử vào đảm bảo chất lượng phần mềm.
+
+**Giảng viên :** PGS.TS Trương Anh Hoàng
+
+**Nhóm 39:**
+
+Lê Văn Nguyên
+
+Đỗ Hoàng Phúc
+
+Nguyễn Như Phúc
+
+Đỗ Đức Quang
+
+Đặng Văn Sướng
+
+_________________________________________________
 
 ## 1.  **Tại sao kiểm thử là** **cần thiết.**
 
