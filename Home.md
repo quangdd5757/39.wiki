@@ -11,7 +11,7 @@
 >Để bắt đầu chúng ta hãy xem xét tại sao kiêm thử là cần thiết. Kiểm thử là cần thiết bởi vì mọi người đều mắc những sai lầm. Một vài lỗi thì không quan trọng, nhưng một vài lỗi thì thực sự đắt giá và đáng nguy hiểm. Chúng ta cần kiểm tra mọi thứ và bất kì thứ gì chúng ta tạo ra bởi vì mọi thứ đều có thể có những sai xót. “Humans make the mistakesall the time”.
 >
 >Chúng ta nên giả định rằng công việc của chúng ta chứa những lỗi, chúng ta cần phải kiểm tra lại nó. Tuy nhiên một vài lỗi đến từ các giả định không đúng, hoặc các điểm mù, do vây chúng ta thường mắc những lỗi giống nhau khi chúng ta đi kiểm tra lại chính công việc của mình và thường thì chúng ta không tìm ra được những lỗi đấy. Do vậy chúng ta phải chú ý đến những thiếu sót này để tránh mắc những sai lầm tương tự lần sau. Một các tốt nhất đó là chúng ta hãy để một người khác kiểm tra công việc của mình, một người có khả năng để phát hiện ra các lỗi mà chúng ta mắc phải.
->
+
 ## 1.2  **Kiểm thử là gì?**
 
 >**Kiểm thử phần mềm** là một cuộc kiểm tra được tiến hành để cung cấp cho các bên liên quan thông tin về chất lượng của sản phẩm phần mềm.
@@ -124,9 +124,9 @@
 
 **Nguyên tắc 2:** Kiểm thử đầy đủ là không thể
 
-> Kiểm thử mọi thứ là không thể thực hiện được. Thay vì kiểm thử toàn bộ, việc phân tích rủi ro và dựa trên mức độ ưu tiên chúng ta có thể tập chung việc kiểm thử vào một số điểm cần thiết.
+> Kiểm thử mọi thứ là không thể thực hiện được. Thay vì kiểm thử toàn bộ, việc phân tích rủi ro và dựa trên mức độ ưu tiên chúng ta có thể tập trung việc kiểm thử vào một số điểm cần thiết.
 
-**Nguyên tắc 3:** Kiểm thứ sớm
+**Nguyên tắc 3:** Kiểm thử sớm
 
 > Để tìm được bug sớm, các hoạt động kiểm thử nên được bắt đầu càng sớm càng tốt trong quy trình phát triển phần mềm hoặc hệ thống, và nên tập trung vào các hoạt động đã định trước.
 
@@ -134,7 +134,7 @@
 
 > Nỗ lực kiểm thử nên tập trung một cách cân đối vào mật độ lỗi dự kiến và lỗi phá hiện ra sau đó trong các module. Một số ít các module thường chứa nhiều lỗi không phát hiện ra trong lúc kiểm thử trước khi phát hành, hoặc chịu trách nhiệm cho hầu hết các lỗi hoạt động của phần mềm.
 
-**Nguyên tắc 5:** Nghich lý của thuốc trừ sâu
+**Nguyên tắc 5:** Nghịch lý của thuốc trừ sâu
 
 > Nếu việc kiểm thử tương tự nhau được lặp lại nhiều lần thì cuối cùng sẽ có một số trường hợp kiểm thử sẽ không tìm thấy bất kì lỗi nào mới. Để khắc phục các trường hợp kiểm thử cần phải được xem xét và sửa đồi thường xuyên, và cần phải viết các test case mới và khác nhau để thực hiện nhiều phần khác nhau của phần mềm hoăc hệ thống để tìm ra lỗi tiềm ẩn nhiều hơn nữa.
 >
@@ -146,7 +146,7 @@
 
 Để hiểu rõ hơn chúng ta xét ví dụ sau:
 
-Vd: Một trương trình có tên “Calculator” có nhiều chức năng nhưng:
+Vd: Một chương trình có tên “Calculator” có nhiều chức năng nhưng:
 
 -   Nếu test chương trình này cho mẫu giáo thì chỉ cần test cộng trừ là được.
 
@@ -158,15 +158,15 @@ Vd: Một trương trình có tên “Calculator” có nhiều chức năng nh�
 
 > Việc tìm và sửa chữa lỗi sẽ không giúp được gì nếu hệ thống được xây dựng xong nhưng không thẻ dùng được và không đáp ứng được nhu cầu của người dùng.
 
-1.  **Quy trình kiểm thử cơ bản.**
+## 3.  **Quy trình kiểm thử cơ bản.**
 
-    1.  **Kế hoạch kiểm thử và sử lý.**
+## 3.1  **Kế hoạch kiểm thử và sử lý.**
 
         Kế hoạch kiểm thử là hoạt động định nghĩa các đối tượng của kiểm thử và đặc tả các hoạt động kiêm thử với mục đích đạt được các đối tượng và nhiệm vụ.
 
         Kiểm soát kiểm thử (Test control) liên quan tới các hoạt động cần thiết để đạt được các đối tượng và nhiệm vụ của dự án. Với mục đích kiểm soát được quá trình kiểm thử thì các hoạt động kiểm thử nên được điểu khiển trong suốt dự án. Kế hoạch kiêm thử mang lại những phản hồi từ các hoạt động điều khiển và kiểm soát.
 
-    2.  **Phân tích và thiết kế kiểm thử.**
+## 3.2  **Phân tích và thiết kế kiểm thử.**
 
 > Đây là hoạt động xuyên suốt mà những đối tượng kiểm thử thông thường được chuyển đổi đến những điều kiện và các trường hợp kiểm thử rõ rệt.
 
